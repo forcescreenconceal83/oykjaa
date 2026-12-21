@@ -38,7 +38,7 @@ speed = [
     "betfairlightweight[speed]==2.24.0"
 ]
 test = [
-    "black==26.5.1",
+    "black==26.10.1",
     "coverage",
     "pre-commit",
     "mkdocs",
